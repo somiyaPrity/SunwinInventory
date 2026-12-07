@@ -13,5 +13,7 @@ namespace SunwinInventory.Services.Interfaces
         Task UpdateAsync(CustomerDto dto);
 
         Task DeleteAsync(int id);
+
+        Task<bool> HasTransactionsAsync(int id);
     }
 }

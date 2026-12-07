@@ -130,5 +130,10 @@ namespace SunwinInventory.Services
         {
             await _repository.DeleteAsync(id);
         }
+
+        public async Task<bool> HasTransactionsAsync(int id)
+        {
+            return await _repository.HasTransactionsAsync(id);
+        }
     }
 }
