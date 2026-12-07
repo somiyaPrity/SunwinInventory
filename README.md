@@ -2,7 +2,7 @@
 
 **Inventory, sales and accounting system for an import and wholesale business, built with ASP.NET Core 8 MVC, Entity Framework Core and SQL Server.**
 
-Sunwin Inventory runs the day-to-day operations of Sunwin Ltd., a plastic and electrical insulation trader. It tracks imported shipments with landed cost in RMB and BDT, keeps stock per warehouse, issues sales invoices with **FIFO stock costing**, manages customer receivables, and produces a fund book, income statement and balance sheet. Access is controlled by a **role-based permission system** down to view, create, edit and delete for each menu.
+Sunwin Inventory runs the day-to-day operations, a plastic and electrical insulation trader. It tracks imported shipments with landed cost in RMB and BDT, keeps stock per warehouse, issues sales invoices with **FIFO stock costing**, manages customer receivables, and produces a fund book, income statement and balance sheet. Access is controlled by a **role-based permission system** down to view, create, edit and delete for each menu.
 
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
 ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core-MVC-512BD4)
