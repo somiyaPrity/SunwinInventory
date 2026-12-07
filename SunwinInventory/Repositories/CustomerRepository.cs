@@ -54,5 +54,13 @@ namespace SunwinInventory.Repositories
                 .OrderByDescending(x => x.CustomerId)
                 .FirstOrDefaultAsync();
         }
+
+        public async Task<bool> HasTransactionsAsync(int id)
+        {
+            return await _context.SalesInvoices
+                       .AnyAsync(x => x.CustomerId == id) ||
+                   await _context.CustomerPayments
+                       .AnyAsync(x => x.CustomerId == id);
+        }
     }
 }

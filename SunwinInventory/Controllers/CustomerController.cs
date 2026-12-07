@@ -82,6 +82,15 @@ namespace SunwinInventory.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Delete(int id)
         {
+            if (await _service.HasTransactionsAsync(id))
+            {
+                TempData["Error"] =
+                    "This customer cannot be deleted because " +
+                    "invoices or payments exist for them.";
+
+                return RedirectToAction(nameof(Index));
+            }
+
             await _service.DeleteAsync(id);
 
             TempData["Success"] = "Customer deleted successfully.";

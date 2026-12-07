@@ -14,5 +14,7 @@ namespace SunwinInventory.Repositories.Interfaces
 
         Task DeleteAsync(int id);
         Task<Customer?> GetLastCustomerAsync();
+
+        Task<bool> HasTransactionsAsync(int id);
     }
 }
